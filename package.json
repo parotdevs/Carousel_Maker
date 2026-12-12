@@ -1,0 +1,21 @@
+{
+  "name": "parotdevs-design-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Design system and HTML-to-PNG/HTML slide rendering engine for Parot Devs (@parotdevs)",
+  "type": "module",
+  "scripts": {
+    "setup:browser": "playwright-core install chromium",
+    "render": "node engine/render.js",
+    "guide": "node engine/render-guide.js",
+    "new-post": "node engine/new-post.js"
+  },
+  "dependencies": {
+    "@fontsource/caveat": "^5.2.5",
+    "@fontsource/instrument-serif": "^5.2.5",
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "@fontsource/plus-jakarta-sans": "^5.2.5",
+    "@fontsource/space-grotesk": "^5.2.5",
+    "playwright-core": "^1.51.0"
+  }
+}

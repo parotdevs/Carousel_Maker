@@ -1,0 +1,13 @@
+{
+  "id": "threads-Gq8JZImYL-jeep-bench",
+  "url": "https://www.threads.com/share/Gq8JZImYL",
+  "resolvedUrl": "https://www.threads.com/@noclipepe/post/Dd-FKF8EafS",
+  "platform": "threads",
+  "creator": "@noclipepe",
+  "format": "video-comparison",
+  "aspectRatio": "4:5",
+  "lane": "hud-benchmark-reel",
+  "paletteObserved": ["#2A2136", "#9896C8", "#FFFFFF"],
+  "templatesObserved": ["benchmark-2up-hud", "verdict-summary"],
+  "files": ["frame-01.png", "frame-context.png"]
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "connection-pool-architecture",
+  "title": "Why Database Connection Pools Break Under Load",
+  "format": "ig_carousel_portrait",
+  "slides": [
+    {
+      "type": "cover-editorial",
+      "title": "Why Your {{Database}} Crashes Before Your ~~API~~ Does",
+      "titleSize": 96,
+      "subtitle": "4 connection pool rules every backend engineer learns the hard way.",
+      "spark": true,
+      "artifact": {
+        "kicker": "POOL TELEMETRY",
+        "title": "Postgres Backend",
+        "lines": [
+          "new Pool()  -> shared once",
+          "idleTimeout -> release unused",
+          "short tx    -> no I/O inside",
+          "PgBouncer   -> multiplex load"
+        ]
+      }
+    },
+    {
+      "type": "split-proof",
+      "step": "01",
+      "title": "Reuse {{one pool}} across the whole process.",
+      "body": "Each Postgres connection reserves OS memory and a backend process.\n\nOpening one per request exhausts slots fast.",
+      "callout": {
+        "label": "Do this:",
+        "text": "Export a single module-level Pool instance and share it."
+      },
+      "note": "One pool per worker process.",
+      "card": {
+        "title": "db/pool.ts",
+        "badge": "Singleton pool reused across routes",
+        "lines": [
+          "import { Pool } from 'pg';",
+          "",
+          { "text": "export const pool = new Pool({", "highlight": true },
+          "  max: 15,",
+          "  idleTimeoutMillis: 10000",
+          "});"
+        ]
+      }
+    },
+    {
+      "type": "stack-compare",
+      "step": "02",
+      "title": "Bound every {{wait queue}} and timeout.",
+      "body": "An unbounded queue turns a slow query into a frozen API.\n\nFail fast so callers recover cleanly.",
+      "note": "Never wait forever.",
+      "bad": {
+        "label": "Default / Unbounded",
+        "code": "connectionTimeoutMillis: 0\nRequests hang indefinitely waiting for a slot"
+      },
+      "good": {
+        "label": "Bounded Fail-Fast",
+        "code": "connectionTimeoutMillis: 2500\nstatement_timeout: 5000\nFast 503 + clean retry"
+      }
+    },
+    {
+      "type": "wide-proof",
+      "step": "03",
+      "title": "Never hold a {{transaction}} across network calls.",
+      "body": "Calling an external API inside BEGIN ... COMMIT locks a database connection while waiting on HTTP.",
+      "note": "Fetch outside, commit fast.",
+      "card": {
+        "title": "orders/checkout.ts",
+        "badge": "Keep DB locks strictly around SQL writes",
+        "lines": [
+          "// 1. External HTTP happens BEFORE acquiring a DB client",
+          { "text": "const receipt = await paymentGateway.charge(order);", "highlight": true },
+          "",
+          "// 2. Hold the transaction only for the atomic write",
+          "await db.transaction(tx => tx.insert(orders).values(receipt));"
+        ]
+      }
+    },
+    {
+      "type": "before-now",
+      "title": "Scaling Serverless Beyond [[Direct Pools]]",
+      "subtitle": "Hundreds of ephemeral workers need a shared connection proxy.",
+      "before": {
+        "tag": "BEFORE [DIRECT CONNECTIONS]",
+        "items": [
+          "Each serverless lambda opens its own local Pool",
+          "Traffic spikes multiply open Postgres backends",
+          "Server hits max_connections under burst load"
+        ]
+      },
+      "now": {
+        "tag": "NOW [TRANSACTION POOLING]",
+        "items": [
+          "App workers connect to PgBouncer in transaction mode",
+          "PgBouncer multiplexes clients onto steady DB slots",
+          "Database stays calm even during lambda fan-out"
+        ]
+      }
+    },
+    {
+      "type": "checklist",
+      "title": "Run this {{4-point check}} before shipping.",
+      "items": [
+        "**Singleton Pool:** Create one Pool instance outside request handlers.",
+        "**Explicit Timeouts:** Cap both `connectionTimeoutMillis` and SQL `statement_timeout`.",
+        "**Always Release:** Wrap manual `pool.connect()` calls in `try / finally` blocks.",
+        "**Pool Proxy:** Put PgBouncer in front of Postgres under burst traffic."
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Save this before your next {{production deploy}}.",
+      "subtitle": "Built for engineers shipping scalable ~~Web • AI • Architecture~~.",
+      "button": "Follow @parotdevs"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ig-DZXb_YWD3SS-chatgpt-free",
+  "url": "https://www.instagram.com/p/DZXb_YWD3SS/",
+  "platform": "instagram",
+  "creator": "@okaashish",
+  "format": "carousel",
+  "aspectRatio": "4:5",
+  "slideCount": 7,
+  "lane": "editorial-serif-diagrams",
+  "paletteObserved": ["#FAFAFA", "#222222", "#0F4C97", "#111111"],
+  "templatesObserved": ["cover-editorial", "quote-callout", "curve-chart", "flywheel", "checklist", "cta"],
+  "files": ["slide-01.png", "cover-context.png"]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "threads-GG7g85FG3-slinky-bench",
+  "url": "https://www.threads.com/share/GG7g85FG3",
+  "resolvedUrl": "https://www.threads.com/@noclipepe/post/DeebisXjlyP",
+  "platform": "threads",
+  "creator": "@noclipepe",
+  "format": "video-comparison",
+  "aspectRatio": "9:16",
+  "lane": "hud-benchmark-reel",
+  "paletteObserved": ["#1D1C21", "#282334", "#F2F1EC", "#9896C8"],
+  "templatesObserved": ["benchmark-3up-hud"],
+  "files": ["frame-01.png", "frame-context.png"]
+}

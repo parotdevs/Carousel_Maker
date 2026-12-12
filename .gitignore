@@ -1,0 +1,12 @@
+node_modules/
+output/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+references/inbox/*.png
+references/inbox/*.jpg
+references/inbox/*.jpeg
+references/inbox/*.webp
+references/inbox/links.txt

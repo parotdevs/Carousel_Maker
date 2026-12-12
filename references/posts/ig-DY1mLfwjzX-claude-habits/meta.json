@@ -1,0 +1,13 @@
+{
+  "id": "ig-DY1mLfwjzX-claude-habits",
+  "url": "https://www.instagram.com/p/DY1mLfwjzX-/",
+  "platform": "instagram",
+  "creator": "@okaashish",
+  "format": "carousel",
+  "aspectRatio": "4:5",
+  "slideCount": 9,
+  "lane": "editorial-serif-grid",
+  "paletteObserved": ["#FAF8F5", "#141413", "#D97757", "#1E1E1D", "#EFECE6"],
+  "templatesObserved": ["cover-editorial", "split-proof", "stack-compare", "wide-proof", "diagram-spot", "cta"],
+  "files": ["slide-01.png", "slide-09-cta.png", "cover-context.png", "cta-context.png"]
+}

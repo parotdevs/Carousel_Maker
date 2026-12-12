@@ -1,0 +1,13 @@
+{
+  "id": "ig-DfRxAhcD6M4-ai-terms",
+  "url": "https://www.instagram.com/p/DfRxAhcD6M4/",
+  "platform": "instagram",
+  "creator": "@okaashish",
+  "format": "carousel",
+  "aspectRatio": "1:1",
+  "slideCount": 14,
+  "lane": "minimalist-concept-explainer",
+  "paletteObserved": ["#FFFFFF", "#111111", "#E85D3F", "#3B82F6"],
+  "templatesObserved": ["concept-single", "concept-vs-two-col", "diagram-loop"],
+  "files": ["slide-01.png", "cover-context.png"]
+}

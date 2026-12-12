@@ -1,0 +1,3 @@
+Always read `AGENTS.md`, `brand/design.md`, `brand/design.json`, `DESIGN.md`, and `engine/SCHEMA.md` before building or editing carousel slides.
+Use `posts/<slug>/slides.json` and run `npm run render -- posts/<slug>/slides.json`, then visually inspect all generated PNGs in `output/<slug>/` before finishing.
+Never use Inter font, emojis on slides, neon purple/cyan gradients, or fabricated metrics.

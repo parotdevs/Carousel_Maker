@@ -1,0 +1,97 @@
+{
+  "brand": {
+    "name": "Parot Devs",
+    "handle": "@parotdevs",
+    "website": "parot.dev",
+    "tagline": "Bunch of Engineers building scalable systems • Web • AI • Architecture",
+    "logo": "brand/assets/logo-mark-tight.png",
+    "logoFull": "brand/assets/logo-mark.png"
+  },
+  "background": "#FAF9F5",
+  "text": "#0F1A1B",
+  "accent": "#047857",
+  "accent_2": "#084548",
+  "font_title": "Instrument Serif",
+  "font_display_sans": "Space Grotesk",
+  "font_body": "Plus Jakarta Sans",
+  "font_mono": "JetBrains Mono",
+  "font_hand": "Caveat",
+  "caption_size": 52,
+  "caption_position": "bottom",
+  "sfx": [],
+  "music": false,
+  "max_hold": 4.0,
+  "palette": {
+    "light": {
+      "canvas": "#FAF9F5",
+      "gridLine": "rgba(8, 69, 72, 0.055)",
+      "card": "#FFFFFF",
+      "cardMuted": "#EFF3F1",
+      "cardWarmHint": "#F3F7EA",
+      "ink": "#0F1A1B",
+      "inkMuted": "#4A5D5E",
+      "pine": "#084548",
+      "emerald": "#047857",
+      "emeraldVivid": "#059773",
+      "sage": "#56B18E",
+      "border": "rgba(8, 69, 72, 0.14)",
+      "borderDashed": "rgba(8, 69, 72, 0.28)"
+    },
+    "dark": {
+      "canvas": "#0A1415",
+      "surface": "#101E20",
+      "surfaceElevated": "#16282A",
+      "ink": "#F3F6F5",
+      "inkMuted": "#9CB3B2",
+      "emerald": "#10B981",
+      "sage": "#56B18E",
+      "chartreuse": "#DDE888",
+      "border": "rgba(86, 177, 142, 0.24)"
+    },
+    "semantic": {
+      "fail": "#D9534F",
+      "failBg": "rgba(217, 83, 79, 0.14)",
+      "pass": "#10B981",
+      "passBg": "rgba(16, 185, 129, 0.14)"
+    }
+  },
+  "formats": {
+    "ig_carousel_portrait": {
+      "width": 1080,
+      "height": 1350,
+      "aspectRatio": "4:5",
+      "paddingX": 76,
+      "paddingTop": 72,
+      "paddingBottom": 68,
+      "gridSize": 36
+    },
+    "ig_carousel_square": {
+      "width": 1080,
+      "height": 1080,
+      "aspectRatio": "1:1",
+      "paddingX": 72,
+      "paddingTop": 64,
+      "paddingBottom": 64,
+      "gridSize": 36
+    },
+    "reel_vertical": {
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9:16",
+      "safeTop": 220,
+      "safeBottom": 340,
+      "safeSide": 64
+    }
+  },
+  "never": [
+    "No Inter font anywhere",
+    "No pure #000000 or pure #FFFFFF gradient AI slop",
+    "No purple/pink/cyan neon outer glows",
+    "No Chartreuse (#DDE888) text on light #FAF9F5 backgrounds (insufficient contrast)",
+    "No generic 3-column equal SaaS feature cards",
+    "No walls of body text (keep lines 3-7 words, max ~35-45 words per slide)",
+    "No fabricated benchmarks, fake SLAs, or made-up numbers",
+    "No emojis in slide typography or badges",
+    "No Swipe footer on the final CTA slide"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "slug": "parot-design-showcase",
+  "title": "Parot Devs Visual Design System — Reference Showcase",
+  "format": "ig_carousel_portrait",
+  "slides": [
+    {
+      "type": "cover-editorial",
+      "title": "How ((Parot Devs|SYSTEM))\nBuilds Slides That\nDon't Look {{AI-Made}}",
+      "titleSize": 96,
+      "subtitle": "Editorial restraint, dark UI proof, and one brand-anchored palette.",
+      "spark": true,
+      "artifact": {
+        "kicker": "BRAND PALETTE",
+        "title": "Derived from the Parot Mark",
+        "lines": [
+          "canvas : #FAF9F5",
+          "pine   : #084548",
+          "accent : #047857",
+          "studio : #0A1415",
+          "spark  : #DDE888"
+        ]
+      }
+    },
+    {
+      "type": "cover-pill",
+      "title": "[[One Unified System]] Across Web, AI & [[Architecture]]",
+      "subtitle": "Built for ~~@parotdevs~~ carousels",
+      "tiles": [
+        { "icon": "nodes", "label": "Systems" },
+        { "icon": "code", "label": "Code Proof" },
+        { "icon": "grid", "label": "Architecture" },
+        { "icon": "board", "label": "Clarity" }
+      ]
+    },
+    {
+      "type": "split-proof",
+      "step": "01",
+      "title": "Anchor abstract points with {{real code}}.",
+      "body": "Don't just describe the fix.\n\nFloat a dark-pine terminal card directly off the graph paper.",
+      "callout": {
+        "label": "Rule:",
+        "text": "One focal concept and one proof block per slide."
+      },
+      "note": "High contrast = fast mobile scan.",
+      "card": {
+        "title": "design.json",
+        "badge": "Tokens loaded live by engine/render.js",
+        "lines": [
+          "{",
+          "  \"background\": \"#FAF9F5\",",
+          { "text": "  \"accent\": \"#047857\",", "highlight": true },
+          "  \"font_title\": \"Instrument Serif\",",
+          "  \"font_mono\": \"JetBrains Mono\"",
+          "}"
+        ]
+      }
+    },
+    {
+      "type": "stack-compare",
+      "step": "02",
+      "title": "Show the {{tradeoff}} side by side.",
+      "body": "Engineers trust concrete comparisons.\n\nPair the fragile default directly against the resilient pattern.",
+      "note": "Clear visual separation.",
+      "bad": {
+        "label": "Generic AI Slop",
+        "code": "Inter font + #000000 bg + purple glow\nDense wall of 80 words per slide"
+      },
+      "good": {
+        "label": "Parot Devs Standard",
+        "code": "Instrument Serif + Alabaster #FAF9F5 grid\nShort 3-7 word beats + Pine #084548 ink"
+      }
+    },
+    {
+      "type": "before-now",
+      "title": "From Mismatched Posts To A [[Cohesive Brand]]",
+      "subtitle": "Every slide reads tokens from one source of truth.",
+      "before": {
+        "tag": "BEFORE [AD-HOC TEMPLATES]",
+        "items": [
+          "Different colors & fonts every week across the grid",
+          "Manual copy-pasting in editors with inconsistent margins",
+          "No shared visual grammar for architecture diagrams"
+        ]
+      },
+      "now": {
+        "tag": "NOW [PAROT ENGINE]",
+        "items": [
+          "Logo-anchored Emerald (#047857) + Alabaster grid (#FAF9F5)",
+          "Single JSON deck compiles to crisp 1080x1350 PNGs",
+          "11 modular archetypes for carousels and Reels"
+        ]
+      }
+    },
+    {
+      "type": "matrix-rows",
+      "title": "Each [[Template]] Has One Clear Job",
+      "rows": [
+        { "key": "cover-editorial", "value": "Serif hook with oval loop or tilted card" },
+        { "key": "split-proof", "value": "Step ring + left beats + dark UI proof" },
+        { "key": "before-now", "value": "Monospace workflow or stack contrast" },
+        { "key": "flywheel", "value": "3-node architecture cycle with arrows" },
+        { "key": "benchmark-hud", "value": "Deep Pine studio comparison cards" }
+      ]
+    },
+    {
+      "type": "flywheel",
+      "title": "How Every {{Carousel}} Flows.",
+      "subtitle": "Three beats keep readers swiping from hook to save.",
+      "nodes": [
+        { "title": "Pattern Interrupt", "body": "Clear serif or pill hook naming the real engineering problem." },
+        { "title": "Concrete Proof", "body": "Dark UI code card, diagram, or side-by-side tradeoff." },
+        { "title": "Actionable Rule", "body": "Short takeaway engineers can apply immediately." }
+      ]
+    },
+    {
+      "type": "benchmark-hud",
+      "timestamp": "WCAG CONTRAST CHECK",
+      "panels": [
+        {
+          "name": "Obsidian Pine on Alabaster",
+          "summary": "Primary editorial headline & body ink (#0F1A1B on #FAF9F5)",
+          "score": "16.84",
+          "maxScore": 21,
+          "unit": ": 1",
+          "verdict": "AAA LEGIBILITY",
+          "metric": "Lane A Primary",
+          "winner": true
+        },
+        {
+          "name": "Chartreuse on Studio Pine",
+          "summary": "Dark-mode HUD highlight (#DDE888 on #0A1415) — never on light",
+          "score": "14.21",
+          "maxScore": 21,
+          "unit": ": 1",
+          "verdict": "AAA DARK HUD",
+          "metric": "Lane B Accent",
+          "winner": false
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ready to ship the next {{@parotdevs}} breakdown.",
+      "subtitle": "Drop your next topic or reference into ~~references/inbox~~.",
+      "button": "Follow @parotdevs"
+    }
+  ]
+}
